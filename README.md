@@ -4,33 +4,41 @@ Bot Discord oficial para consultar pontuações e rankings da Onre Finance de fo
 
 ## 📋 Funcionalidades
 
-- 🏆 **Consulta de Pontos**: Visualize a pontuação atual de qualquer carteira
-- 🥇 **Ranking**: Veja a posição no ranking global
+- 🏆 **Comando `/rank`**: Consulta completa de pontos, ranking e estatísticas
+- 🥇 **Ranking Global**: Veja sua posição entre todos os participantes
+- 💰 **Pontuação Detalhada**: Visualize pontos formatados e organizados
 - ⚡ **Cache Inteligente**: Respostas rápidas com cache de 5 minutos
-- 🛡️ **Rate Limiting**: Proteção contra spam e sobrecarga
+- 🛡️ **Rate Limiting**: Proteção contra spam (10 comandos/minuto)
 - 📊 **Logging Completo**: Monitoramento detalhado de todas as operações
-- 🔒 **Segurança**: Boas práticas de segurança implementadas
+- 🔒 **Segurança**: Validação de carteiras e tratamento de erros
+- 🎯 **Mensagens Motivacionais**: Feedback personalizado baseado na posição
 
 ## 🚀 Comandos Disponíveis
 
-### `/points <carteira>`
-Consulta pontos e ranking completos de uma carteira.
-
-**Exemplo:**
-```
-/points 0x1234567890123456789012345678901234567890
-```
-
 ### `/rank <carteira>`
-Consulta apenas o ranking de uma carteira com mensagens motivacionais.
+Consulta pontos, ranking e todas as informações da carteira na Onre Finance.
+
+**O que o comando retorna:**
+- 🏆 Pontuação total atual
+- 🥇 Posição no ranking global
+- 📊 Estatísticas detalhadas
+- 💡 Mensagens motivacionais
 
 **Exemplo:**
 ```
 /rank 0x1234567890123456789012345678901234567890
 ```
 
-### `/help`
-Exibe informações de ajuda e instruções de uso.
+**Resultado:**
+```
+🏆 Ranking Onre Finance
+
+👤 Carteira: 0x1234...7890
+🎯 Pontos: 1,250.50
+🥇 Ranking: #42 de 1,500
+
+🚀 Continue assim! Você está no top 3%!
+```
 
 ## 🛠️ Instalação e Configuração
 
