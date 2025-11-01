@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: onre-discord-bot
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 3000
+      - key: DISCORD_TOKEN
+        sync: false
+      - key: DISCORD_CLIENT_ID
+        sync: false
+      - key: ONRE_API_BASE_URL
+        value: https://rewards.api.onre.finance/api/v1
+      - key: CACHE_TTL
+        value: 300
+      - key: RATE_LIMIT_WINDOW_MS
+        value: 60000
+      - key: RATE_LIMIT_MAX_REQUESTS
+        value: 10
+      - key: LOG_LEVEL
+        value: info
