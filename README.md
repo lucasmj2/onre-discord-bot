@@ -22,7 +22,7 @@ Consulta pontos, ranking e todas as informações da carteira na Onre Finance.
 - 🏆 Pontuação total atual
 - 🥇 Posição no ranking global
 - 📊 Estatísticas detalhadas
-- 💡 Mensagens motivacionais
+
 
 **Exemplo:**
 ```
@@ -35,9 +35,8 @@ Consulta pontos, ranking e todas as informações da carteira na Onre Finance.
 
 👤 Carteira: 0x1234...7890
 🎯 Pontos: 1,250.50
-🥇 Ranking: #42 de 1,500
+🥇 Ranking: #1500
 
-🚀 Continue assim! Você está no top 3%!
 ```
 
 ## 🛠️ Instalação e Configuração
