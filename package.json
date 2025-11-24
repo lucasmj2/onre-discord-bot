@@ -36,7 +36,7 @@
   "author": "Onre Finance Team",
   "license": "MIT",
   "dependencies": {
-    "discord.js": "^14.14.1",
+    "discord.js": "^14.25.1",
     "axios": "^1.6.2",
     "dotenv": "^16.3.1",
     "node-cache": "^5.1.2",
